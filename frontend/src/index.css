@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+    --font-sans: 'Inter', 'system-ui', 'sans-serif';
+    --font-mono: 'JetBrains Mono', 'Fira Code', 'monospace';
+}
+
+:root {
+    --bg-base: #0f1117;
+    --bg-surface: #161b22;
+    --bg-elevated: #1c2230;
+    --border-default: #242c3a;
+    --border-subtle: #1e2635;
+    --text-primary: #e6edf3;
+    --text-secondary: #8b949e;
+    --text-muted: #4d5766;
+    --accent: #4f6ef7;
+    --accent-hover: #6479f8;
+    --danger: #f85149;
+    --success: #3fb950;
+    --warning: #d29922;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--bg-base);
+    color: var(--text-primary);
+    font-family: 'Inter', 'system-ui', sans-serif;
+    font-feature-settings: "kern" 1, "liga" 1, "cv02" 1, "cv03" 1, "cv04" 1;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+::-webkit-scrollbar-thumb {
+    background: #2d3748;
+    border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #4a5568;
+}
+
+/* Form elements */
+input, select, textarea {
+    font-family: inherit;
+    font-size: 0.875rem;
+}
+
+input[type="range"] {
+    accent-color: #4f6ef7;
+}
+
+input[type="checkbox"] {
+    accent-color: #4f6ef7;
+}
+
+/* Transition base */
+.transition-base {
+    transition: all 0.15s ease;
+}
+
+/* Status indicator pulse */
+@keyframes status-pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.4; }
+}
+.status-pulse {
+    animation: status-pulse 2s ease-in-out infinite;
+}
+
+/* Terminal blink */
+@keyframes cursor-blink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0; }
+}
+.cursor-blink {
+    animation: cursor-blink 1s step-end infinite;
+}
+
+/* Fade-in */
+@keyframes fade-in {
+    from { opacity: 0; transform: translateY(4px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+.animate-fade-in {
+    animation: fade-in 0.2s ease-out forwards;
+}
+
+/* Slide-in for messages */
+@keyframes slide-in-right {
+    from { opacity: 0; transform: translateX(8px); }
+    to { opacity: 1; transform: translateX(0); }
+}
+.animate-slide-right {
+    animation: slide-in-right 0.18s ease-out;
+}

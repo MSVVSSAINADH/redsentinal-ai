@@ -1,0 +1,73 @@
+# ─── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+.env
+.venv/
+
+# Environment files (keep .env.example, ignore actual .env)
+backend/.env
+.env
+
+# Pytest cache
+.pytest_cache/
+backend/.pytest_cache/
+.cache/
+
+# Coverage
+.coverage
+htmlcov/
+coverage.xml
+
+# ─── Dev / Debug Artifacts ────────────────────────────────────────────────────
+backend/output.txt
+backend/test_satish.py
+backend/find_hash.py
+verify_social_eng.py
+
+# ─── Duplicate ML Model Directories ──────────────────────────────────────────
+# Root ml_models/ is the source of truth — these are duplicates
+ml_models/ml_models/
+backend/ml_models/
+
+# ─── ML Training Artifacts ────────────────────────────────────────────────────
+*.log
+*.tmp
+
+# ─── Node / Frontend ──────────────────────────────────────────────────────────
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ─── Editor & OS ──────────────────────────────────────────────────────────────
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ─── Jupyter (if any exploration notebooks) ───────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ─── Compiled / Build Artifacts ───────────────────────────────────────────────
+*.egg-info/
+dist/
+build/
+*.egg
